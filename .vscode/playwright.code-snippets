@@ -1,0 +1,73 @@
+{
+  "Playwright test case": {
+    "prefix": "pwtest",
+    "body": [
+      "// Why: $1",
+      "test('$2', async ({ loginPage }) => {",
+      "  await test.step('$3', async () => {",
+      "    $0",
+      "  });",
+      "});"
+    ],
+    "description": "New Playwright test with loginPage fixture"
+  },
+  "Playwright test step": {
+    "prefix": "pwstep",
+    "body": [
+      "await test.step('$1', async () => {",
+      "  $0",
+      "});"
+    ],
+    "description": "New test.step block"
+  },
+  "Playwright describe block": {
+    "prefix": "pwdescribe",
+    "body": [
+      "test.describe('$1', () => {",
+      "  $0",
+      "});"
+    ],
+    "description": "New test.describe block"
+  },
+  "Playwright beforeEach": {
+    "prefix": "pwbefore",
+    "body": [
+      "test.beforeEach(async ({ page }) => {",
+      "  await page.goto('$0');",
+      "});"
+    ],
+    "description": "beforeEach with page.goto"
+  },
+  "Page Object click method": {
+    "prefix": "pwclick",
+    "body": [
+      "async clickOn${1:Element}(): Promise<void> {",
+      "  await this.${2:locator}.click();",
+      "}"
+    ],
+    "description": "New click method in Page Object"
+  },
+  "Page Object fill method": {
+    "prefix": "pwfill",
+    "body": [
+      "async fill${1:Field}(value: string): Promise<void> {",
+      "  await this.${2:locator}.fill(value);",
+      "}"
+    ],
+    "description": "New fill method in Page Object"
+  },
+  "Page Object waitForText": {
+    "prefix": "pwwaittext",
+    "body": [
+      "await loginPage.waitForText('$1', 'visible');"
+    ],
+    "description": "Wait for text to be visible"
+  },
+  "Page Object waitForUrl": {
+    "prefix": "pwwaiturl",
+    "body": [
+      "await loginPage.waitForUrl('**/$0');"
+    ],
+    "description": "Wait for URL with wildcard"
+  }
+}

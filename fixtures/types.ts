@@ -1,0 +1,1 @@
+export type LocatorState = "attached" | "detached" | "visible" | "hidden";

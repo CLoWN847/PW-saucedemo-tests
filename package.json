@@ -1,0 +1,27 @@
+{
+  "name": "playwright_demo_project",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "smoke_tests": "npx playwright test --grep @smoke",
+    "regression_tests": "npx playwright test --grep @regression"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CLoWN847/Playwright_demo_project.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/CLoWN847/Playwright_demo_project/issues"
+  },
+  "homepage": "https://github.com/CLoWN847/Playwright_demo_project#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.54.2",
+    "@types/node": "^25.9.0",
+    "prettier": "^3.8.3"
+  }
+}
