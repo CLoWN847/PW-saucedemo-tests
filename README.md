@@ -9,8 +9,8 @@ Automated end-to-end tests for [saucedemo.com](https://www.saucedemo.com) built 
 ## Installation
 
 ```bash
-git clone https://github.com/CLoWN847/Playwright_demo_project.git
-cd Playwright_demo_project
+git clone https://github.com/CLoWN847/PW-saucedemo-tests.git
+cd PW-saucedemo-tests
 npm install
 npx playwright install
 ```
