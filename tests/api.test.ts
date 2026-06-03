@@ -1,5 +1,4 @@
 import { test, expect } from '@playwright/test';
-import users from '../fixtures/users.json';
 
 const BASE_URL = 'https://reqres.in';
 const RESPONSE_TIME_LIMIT = 3000;
